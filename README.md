@@ -83,7 +83,7 @@ A Hangman-style game built for Raspberry Pi that challenges players to decode Mo
 <br/>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,git,github,linux,vscode&theme=dark&perline=13" />
+  <img src="https://skillicons.dev/icons?i=python,c,java,js,html,css,react,git,github,vscode&theme=dark&perline=13" />
 </p>
 
 <br/>
