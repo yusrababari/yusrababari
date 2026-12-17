@@ -92,9 +92,8 @@ A Hangman-style game built for Raspberry Pi that challenges players to decode Mo
 
 | Area | Stack |
 | :--- | :--- |
-| 🤖 **AI / ML** | Vector search (pgvector)|
-| ⚙️ **Core** | TypeScript • PostgreSQL |
-| 🔧 **Workflow** | Docker  |
+| 🤖 **AI / ML** | Vector search (pgvector)
+
 
 <br/>
 
