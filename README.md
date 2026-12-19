@@ -79,25 +79,6 @@ A Hangman-style game built for Raspberry Pi that challenges players to decode Mo
 </tr>
 </table>
 
-<br/>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,java,c,git,github,vercel,vscode&theme=dark&perline=13" />
-</p>
-
-<br/>
-
-## <img src="https://user-images.githubusercontent.com/74038190/212284100-561b974f-3213-4012-833b-b08d48a52880.gif" width="25"> <font color="#f472b6"> 🌌 Currently Learning</font>
-
-| Area | Stack |
-| :--- | :--- |
-| 🤖 **AI / ML** | Vector search (pgvector)
-
-
-<br/>
-
-
-
 </p>
 
 <br/>
