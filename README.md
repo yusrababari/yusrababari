@@ -39,20 +39,13 @@ I love exploring **AI, machine learning, and web development**, and I'm currentl
 
 <font color="#fce7f3">
 
-### 📊 Twitter Sentiment Analysis
-**Signal** is a stylish real-time Twitter sentiment analysis engine. It evaluates raw tweet text, detects emotional tone, and classifies sentiments — **Positive**, **Negative**, or **Neutral** — using intuitive visual meters and real-time breakdowns.
-<br />
-🔗 **Live Link:** <a href="https://twitter-sentiment-analysis-blond.vercel.app/" target="_blank"><font color="#f472b6"><u>twitter-sentiment-analysis-blond.vercel.app</u></font></a>
 
 ### 🎬 CineRAG
 **CineRAG** is a Retrieval-Augmented Generation (RAG) chatbot that answers movie-related questions using context-aware retrieval and LLM prompting. It features a document ingestion and text-chunking pipeline to improve accuracy and reduce hallucinations, with a responsive React + Vite frontend.
 <br />
 🔗 **Live Link:** <a href="https://cine-rag.vercel.app/" target="_blank"><font color="#f472b6"><u>cine-rag.vercel.app</u></font></a>
 
-### LectureLens
-LectureLens turns lecture PDFs into easy-to-read summaries, glossaries, and practice questions, using AI that only pulls from the actual document — so nothing is made up. It's built to be accessible for everyone, with keyboard navigation, screen reader support, and adjustable reading levels.
-<br />
-🔗 **Live Link:** <a href="https://lecturelens-seven.vercel.app/" target="_blank"><font color="#f472b6"><u>https://lecturelens-seven.vercel.app/</u></font></a>
+
 ### 📚 Heart Disease ML Classifier
 A full-stack machine learning application that predicts heart disease risk from clinical data. Includes exploratory data analysis and feature engineering on the UCI dataset, comparison of multiple classification models, and a FastAPI backend serving real-time predictions to a React frontend.
 <br />
